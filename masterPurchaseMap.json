@@ -468,6 +468,9 @@
       },
       {
         "assetBundleName":"monthly_mission_2611", "seq":15, "publishedAt":1793458800000, "closedAt":1796050799000
+      },
+      {
+        "assetBundleName":"monthly_mission_2612", "seq":15, "publishedAt":1796050800000, "closedAt":1798729199000
       }
     ]
   },
@@ -7819,6 +7822,49 @@
       }
     ],
     "seq":24, "purchaseMenuId":4, "homeBalloonPriority":40, "homeBalloonMessage":"お得なスターキャンペーン♪"
+  },
+  "1375":{
+    "purchaseId":1375, "purchaseCategory":"limited_term", "productName":"毎月買えるお得なスター①", "description":"[505050FF]１２２０個（７８０個 [-][FF3B72FF]＋ ４４０個[-][505050FF]）[-]", "label":"毎月2回限定", "purchaseLimit":2, "publishedAt":1795932000000, "closedAt":1798696799000, "detail":[
+      {
+        "purchaseId":1375, "seq":1, "resourceType":"paid_star", "quantity":1220
+      }
+    ],
+    "seq":25, "purchaseMenuId":4, "homeBalloonPriority":60, "homeBalloonMessage":"毎月買えるお得なスター♪"
+  },
+  "1376":{
+    "purchaseId":1376, "purchaseCategory":"limited_term", "productName":"毎月買えるお得なスター②", "description":"[505050FF]４１５０個（２７００個 [-][FF3B72FF]＋ １４５０個[-][505050FF]）[-]", "label":"毎月2回限定", "purchaseLimit":2, "publishedAt":1795932000000, "closedAt":1798696799000, "detail":[
+      {
+        "purchaseId":1376, "seq":1, "resourceType":"paid_star", "quantity":4150
+      }
+    ],
+    "seq":26, "purchaseMenuId":4, "homeBalloonPriority":60, "homeBalloonMessage":"毎月買えるお得なスター♪"
+  },
+  "1377":{
+    "purchaseId":1377, "purchaseCategory":"limited_term", "productName":"毎月買えるお得なスター③", "description":"[505050FF]６０００個（４０５０個 [-][FF3B72FF]＋ １９５０個[-][505050FF]）[-]", "label":"毎月2回限定", "purchaseLimit":2, "publishedAt":1795932000000, "closedAt":1798696799000, "detail":[
+      {
+        "purchaseId":1377, "seq":1, "resourceType":"paid_star", "quantity":6000
+      }
+    ],
+    "seq":27, "purchaseMenuId":4, "homeBalloonPriority":60, "homeBalloonMessage":"毎月買えるお得なスター♪"
+  },
+  "1378":{
+    "purchaseId":1378, "purchaseCategory":"limited_term", "productName":"毎月買えるお得なスター④", "description":"[505050FF]７３５０個（５０００個 [-][FF3B72FF]＋ ２３５０個[-][505050FF]）[-]", "label":"毎月2回限定", "purchaseLimit":2, "publishedAt":1795932000000, "closedAt":1798696799000, "detail":[
+      {
+        "purchaseId":1378, "seq":1, "resourceType":"paid_star", "quantity":7350
+      }
+    ],
+    "seq":28, "purchaseMenuId":999
+  },
+  "1379":{
+    "purchaseId":1379, "purchaseCategory":"item_set", "productName":"プレゼントコード", "description":"プレゼントコードでもらえるお得なセット", "purchaseLimit":1, "publishedAt":1795932000000, "closedAt":1798696799000, "detail":[
+      {
+        "purchaseId":1379, "seq":1, "resourceType":"star", "quantity":100
+      },
+      {
+        "purchaseId":1379, "seq":2, "resourceType":"live_boost_recovery_item", "resourceId":1, "quantity":3
+      }
+    ],
+    "seq":999, "purchaseMenuId":999
   },
   "1001":{
     "purchaseId":1001, "purchaseCategory":"star", "productName":"スターA", "description":"[505050FF]８０個[-]", "publishedAt":1664895600000, "detail":[

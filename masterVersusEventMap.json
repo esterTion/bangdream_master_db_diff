@@ -1,1 +1,361 @@
-[]
+{
+  "350":{
+    "eventId":350, "attributes":[
+      {
+        "eventId":350, "attribute":"powerful", "percent":10
+      }
+    ],
+    "characters":[
+      {
+        "eventId":350, "characterId":12, "percent":20, "seq":3
+      },
+      {
+        "eventId":350, "characterId":16, "percent":20, "seq":1
+      },
+      {
+        "eventId":350, "characterId":21, "percent":20, "seq":5
+      },
+      {
+        "eventId":350, "characterId":30, "percent":20, "seq":4
+      },
+      {
+        "eventId":350, "characterId":35, "percent":20, "seq":2
+      }
+    ],
+    "stories":[
+      {
+        "eventId":350, "seq":0, "caption":"オープニング", "title":"『めりーくりすます』って", "synopsis":"世間はクリスマスムード一色。\n浮足立つ人々を見ながらチュチュは……", "scenarioId":"event350-01", "coverImage":"350_0", "backgroundImage":"0", "releasePt":0, "releaseConditions":"オープニングシナリオ", "backgroundImageId":752, "mainStoryId":0, "rewards":[
+          {
+            "id":5254, "eventId":350, "seq":0, "rewardType":"item", "rewardId":13, "rewardQuantity":1
+          },
+          {
+            "id":5255, "eventId":350, "seq":0, "rewardType":"star", "rewardQuantity":50
+          }
+        ]
+      },
+      {
+        "eventId":350, "seq":1, "caption":"第１話", "title":"一緒にやらない？", "synopsis":"チュチュと偶然出会った彩は、\nいつもと違うチュチュの様子に――？", "scenarioId":"event350-02", "coverImage":"350_1", "backgroundImage":"0", "releasePt":1500, "releaseConditions":"1500イベントP達成", "backgroundImageId":766, "mainStoryId":0, "rewards":[
+          {
+            "id":5256, "eventId":350, "seq":1, "rewardType":"item", "rewardId":13, "rewardQuantity":1
+          },
+          {
+            "id":5257, "eventId":350, "seq":1, "rewardType":"star", "rewardQuantity":50
+          }
+        ]
+      },
+      {
+        "eventId":350, "seq":2, "caption":"第２話", "title":"クリスマスといえば", "synopsis":"彩によって集められた個性的なメンバー。\n各々のやりたいことを話し合ってみることに", "scenarioId":"event350-03", "coverImage":"350_2", "backgroundImage":"0", "releasePt":4000, "releaseConditions":"4000イベントP達成", "backgroundImageId":476, "mainStoryId":0, "rewards":[
+          {
+            "id":5258, "eventId":350, "seq":2, "rewardType":"item", "rewardId":13, "rewardQuantity":1
+          },
+          {
+            "id":5259, "eventId":350, "seq":2, "rewardType":"star", "rewardQuantity":50
+          }
+        ]
+      },
+      {
+        "eventId":350, "seq":3, "caption":"第３話", "title":"聖夜に向かって", "synopsis":"パーティのための買い出しに来た５人。\n滑り出しは順調のようだが……？", "scenarioId":"event350-04", "coverImage":"350_3", "backgroundImage":"0", "releasePt":9000, "releaseConditions":"9000イベントP達成", "backgroundImageId":76, "mainStoryId":0, "rewards":[
+          {
+            "id":5260, "eventId":350, "seq":3, "rewardType":"item", "rewardId":13, "rewardQuantity":1
+          },
+          {
+            "id":5261, "eventId":350, "seq":3, "rewardType":"star", "rewardQuantity":50
+          }
+        ]
+      },
+      {
+        "eventId":350, "seq":4, "caption":"第４話", "title":"今日はクリスマス", "synopsis":"いよいよ迎えたパーティ当日。\nまずケーキ作りから始めるのだが……", "scenarioId":"event350-05", "coverImage":"350_4", "backgroundImage":"0", "releasePt":17500, "releaseConditions":"17500イベントP達成", "backgroundImageId":570, "mainStoryId":0, "rewards":[
+          {
+            "id":5262, "eventId":350, "seq":4, "rewardType":"item", "rewardId":13, "rewardQuantity":1
+          },
+          {
+            "id":5263, "eventId":350, "seq":4, "rewardType":"star", "rewardQuantity":50
+          }
+        ]
+      },
+      {
+        "eventId":350, "seq":5, "caption":"第５話", "title":"なんでアナタは……", "synopsis":"クリスマスツリーに、手作りケーキ、\n５人で考えた最高のパーティは続いていく", "scenarioId":"event350-06", "coverImage":"350_5", "backgroundImage":"0", "releasePt":25000, "releaseConditions":"25000イベントP達成", "backgroundImageId":1317, "mainStoryId":0, "rewards":[
+          {
+            "id":5264, "eventId":350, "seq":5, "rewardType":"item", "rewardId":13, "rewardQuantity":1
+          },
+          {
+            "id":5265, "eventId":350, "seq":5, "rewardType":"star", "rewardQuantity":50
+          }
+        ]
+      },
+      {
+        "eventId":350, "seq":6, "caption":"エンディング", "title":"サンタがくれたもの", "synopsis":"楽しい時間はあっという間。\nパーティを終えたチュチュのもとには……", "scenarioId":"event350-07", "coverImage":"350_6", "backgroundImage":"0", "releasePt":35000, "releaseConditions":"35000イベントP達成", "backgroundImageId":1317, "mainStoryId":0, "rewards":[
+          {
+            "id":5266, "eventId":350, "seq":6, "rewardType":"item", "rewardId":13, "rewardQuantity":1
+          },
+          {
+            "id":5267, "eventId":350, "seq":6, "rewardType":"star", "rewardQuantity":50
+          }
+        ]
+      }
+    ],
+    "musics":[
+      {
+        "eventId":350, "musicId":833, "seq":1, "musicRankingRewards":[
+          {
+            "id":7993, "eventId":350, "musicId":833, "fromRank":1, "toRank":1, "resourceType":"degree", "resourceId":10549, "quantity":1, "recommendFlg":1
+          },
+          {
+            "id":7994, "eventId":350, "musicId":833, "fromRank":1, "toRank":1, "resourceType":"voice_stamp", "resourceId":630, "quantity":1, "recommendFlg":1
+          },
+          {
+            "id":7995, "eventId":350, "musicId":833, "fromRank":1, "toRank":1, "resourceType":"practice_ticket", "resourceId":8, "quantity":5, "recommendFlg":0
+          },
+          {
+            "id":7996, "eventId":350, "musicId":833, "fromRank":2, "toRank":2, "resourceType":"degree", "resourceId":10550, "quantity":1, "recommendFlg":1
+          },
+          {
+            "id":7997, "eventId":350, "musicId":833, "fromRank":2, "toRank":2, "resourceType":"voice_stamp", "resourceId":630, "quantity":1, "recommendFlg":1
+          },
+          {
+            "id":7998, "eventId":350, "musicId":833, "fromRank":2, "toRank":2, "resourceType":"practice_ticket", "resourceId":8, "quantity":5, "recommendFlg":0
+          },
+          {
+            "id":7999, "eventId":350, "musicId":833, "fromRank":3, "toRank":3, "resourceType":"degree", "resourceId":10551, "quantity":1, "recommendFlg":1
+          },
+          {
+            "id":8000, "eventId":350, "musicId":833, "fromRank":3, "toRank":3, "resourceType":"voice_stamp", "resourceId":630, "quantity":1, "recommendFlg":1
+          },
+          {
+            "id":8001, "eventId":350, "musicId":833, "fromRank":3, "toRank":3, "resourceType":"practice_ticket", "resourceId":8, "quantity":5, "recommendFlg":0
+          },
+          {
+            "id":8002, "eventId":350, "musicId":833, "fromRank":4, "toRank":10, "resourceType":"degree", "resourceId":10552, "quantity":1, "recommendFlg":1
+          },
+          {
+            "id":8003, "eventId":350, "musicId":833, "fromRank":4, "toRank":10, "resourceType":"voice_stamp", "resourceId":630, "quantity":1, "recommendFlg":1
+          },
+          {
+            "id":8004, "eventId":350, "musicId":833, "fromRank":4, "toRank":10, "resourceType":"practice_ticket", "resourceId":8, "quantity":5, "recommendFlg":0
+          },
+          {
+            "id":8005, "eventId":350, "musicId":833, "fromRank":11, "toRank":20, "resourceType":"degree", "resourceId":10553, "quantity":1, "recommendFlg":1
+          },
+          {
+            "id":8006, "eventId":350, "musicId":833, "fromRank":11, "toRank":20, "resourceType":"voice_stamp", "resourceId":630, "quantity":1, "recommendFlg":1
+          },
+          {
+            "id":8007, "eventId":350, "musicId":833, "fromRank":11, "toRank":20, "resourceType":"practice_ticket", "resourceId":8, "quantity":5, "recommendFlg":0
+          },
+          {
+            "id":8008, "eventId":350, "musicId":833, "fromRank":21, "toRank":30, "resourceType":"degree", "resourceId":10554, "quantity":1, "recommendFlg":1
+          },
+          {
+            "id":8009, "eventId":350, "musicId":833, "fromRank":21, "toRank":30, "resourceType":"voice_stamp", "resourceId":630, "quantity":1, "recommendFlg":1
+          },
+          {
+            "id":8010, "eventId":350, "musicId":833, "fromRank":21, "toRank":30, "resourceType":"practice_ticket", "resourceId":8, "quantity":5, "recommendFlg":0
+          },
+          {
+            "id":8011, "eventId":350, "musicId":833, "fromRank":31, "toRank":40, "resourceType":"degree", "resourceId":10555, "quantity":1, "recommendFlg":1
+          },
+          {
+            "id":8012, "eventId":350, "musicId":833, "fromRank":31, "toRank":40, "resourceType":"voice_stamp", "resourceId":630, "quantity":1, "recommendFlg":1
+          },
+          {
+            "id":8013, "eventId":350, "musicId":833, "fromRank":31, "toRank":40, "resourceType":"practice_ticket", "resourceId":8, "quantity":5, "recommendFlg":0
+          },
+          {
+            "id":8014, "eventId":350, "musicId":833, "fromRank":41, "toRank":50, "resourceType":"degree", "resourceId":10556, "quantity":1, "recommendFlg":1
+          },
+          {
+            "id":8015, "eventId":350, "musicId":833, "fromRank":41, "toRank":50, "resourceType":"voice_stamp", "resourceId":630, "quantity":1, "recommendFlg":1
+          },
+          {
+            "id":8016, "eventId":350, "musicId":833, "fromRank":41, "toRank":50, "resourceType":"practice_ticket", "resourceId":8, "quantity":5, "recommendFlg":0
+          },
+          {
+            "id":8017, "eventId":350, "musicId":833, "fromRank":51, "toRank":100, "resourceType":"degree", "resourceId":10557, "quantity":1, "recommendFlg":0
+          },
+          {
+            "id":8018, "eventId":350, "musicId":833, "fromRank":51, "toRank":100, "resourceType":"voice_stamp", "resourceId":630, "quantity":1, "recommendFlg":1
+          },
+          {
+            "id":8019, "eventId":350, "musicId":833, "fromRank":51, "toRank":100, "resourceType":"practice_ticket", "resourceId":8, "quantity":5, "recommendFlg":0
+          },
+          {
+            "id":8020, "eventId":350, "musicId":833, "fromRank":101, "toRank":200, "resourceType":"degree", "resourceId":10558, "quantity":1, "recommendFlg":0
+          },
+          {
+            "id":8021, "eventId":350, "musicId":833, "fromRank":101, "toRank":200, "resourceType":"voice_stamp", "resourceId":630, "quantity":1, "recommendFlg":1
+          },
+          {
+            "id":8022, "eventId":350, "musicId":833, "fromRank":101, "toRank":200, "resourceType":"practice_ticket", "resourceId":8, "quantity":4, "recommendFlg":0
+          },
+          {
+            "id":8023, "eventId":350, "musicId":833, "fromRank":201, "toRank":300, "resourceType":"degree", "resourceId":10559, "quantity":1, "recommendFlg":0
+          },
+          {
+            "id":8024, "eventId":350, "musicId":833, "fromRank":201, "toRank":300, "resourceType":"voice_stamp", "resourceId":630, "quantity":1, "recommendFlg":1
+          },
+          {
+            "id":8025, "eventId":350, "musicId":833, "fromRank":201, "toRank":300, "resourceType":"practice_ticket", "resourceId":8, "quantity":4, "recommendFlg":0
+          },
+          {
+            "id":8026, "eventId":350, "musicId":833, "fromRank":301, "toRank":400, "resourceType":"degree", "resourceId":10560, "quantity":1, "recommendFlg":0
+          },
+          {
+            "id":8027, "eventId":350, "musicId":833, "fromRank":301, "toRank":400, "resourceType":"voice_stamp", "resourceId":630, "quantity":1, "recommendFlg":1
+          },
+          {
+            "id":8028, "eventId":350, "musicId":833, "fromRank":301, "toRank":400, "resourceType":"practice_ticket", "resourceId":8, "quantity":4, "recommendFlg":0
+          },
+          {
+            "id":8029, "eventId":350, "musicId":833, "fromRank":401, "toRank":500, "resourceType":"degree", "resourceId":10561, "quantity":1, "recommendFlg":0
+          },
+          {
+            "id":8030, "eventId":350, "musicId":833, "fromRank":401, "toRank":500, "resourceType":"voice_stamp", "resourceId":630, "quantity":1, "recommendFlg":1
+          },
+          {
+            "id":8031, "eventId":350, "musicId":833, "fromRank":401, "toRank":500, "resourceType":"practice_ticket", "resourceId":8, "quantity":4, "recommendFlg":0
+          },
+          {
+            "id":8032, "eventId":350, "musicId":833, "fromRank":501, "toRank":1000, "resourceType":"degree", "resourceId":10562, "quantity":1, "recommendFlg":0
+          },
+          {
+            "id":8033, "eventId":350, "musicId":833, "fromRank":501, "toRank":1000, "resourceType":"practice_ticket", "resourceId":8, "quantity":4, "recommendFlg":0
+          },
+          {
+            "id":8034, "eventId":350, "musicId":833, "fromRank":1001, "toRank":2000, "resourceType":"practice_ticket", "resourceId":8, "quantity":3, "recommendFlg":0
+          },
+          {
+            "id":8035, "eventId":350, "musicId":833, "fromRank":2001, "toRank":5000, "resourceType":"practice_ticket", "resourceId":8, "quantity":3, "recommendFlg":0
+          },
+          {
+            "id":8036, "eventId":350, "musicId":833, "fromRank":5001, "toRank":10000, "resourceType":"practice_ticket", "resourceId":8, "quantity":3, "recommendFlg":0
+          },
+          {
+            "id":8037, "eventId":350, "musicId":833, "fromRank":10001, "toRank":20000, "resourceType":"practice_ticket", "resourceId":8, "quantity":2, "recommendFlg":0
+          },
+          {
+            "id":8038, "eventId":350, "musicId":833, "fromRank":20001, "toRank":30000, "resourceType":"practice_ticket", "resourceId":8, "quantity":1, "recommendFlg":0
+          },
+          {
+            "id":8039, "eventId":350, "musicId":833, "fromRank":30001, "toRank":50000, "resourceType":"practice_ticket", "resourceId":8, "quantity":1, "recommendFlg":0
+          },
+          {
+            "id":8040, "eventId":350, "musicId":833, "fromRank":50001, "toRank":100000, "resourceType":"practice_ticket", "resourceId":7, "quantity":5, "recommendFlg":0
+          }
+        ]
+      }
+    ],
+    "eventCharacterParameterBonus":{
+      "eventId":350, "performance":0, "technique":0, "visual":50
+    },
+    "eventAttributeAndCharacterBonus":{
+      "eventId":350, "pointPercent":0, "parameterPercent":20
+    },
+    "members":{
+      "2564":{
+        "eventId":350, "situationId":2564, "percent":20, "seq":1
+      },
+      "2565":{
+        "eventId":350, "situationId":2565, "percent":20, "seq":2
+      },
+      "2568":{
+        "eventId":350, "situationId":2568, "percent":20, "seq":3
+      },
+      "2569":{
+        "eventId":350, "situationId":2569, "percent":20, "seq":4
+      },
+      "2570":{
+        "eventId":350, "situationId":2570, "percent":20, "seq":5
+      }
+    },
+    "limitBreaks":{
+      "1":[
+        {
+          "rarity":1, "rank":0, "percent":0
+        },
+        {
+          "rarity":1, "rank":1, "percent":0.2
+        },
+        {
+          "rarity":1, "rank":2, "percent":0.3
+        },
+        {
+          "rarity":1, "rank":3, "percent":0.4
+        },
+        {
+          "rarity":1, "rank":4, "percent":0.5
+        }
+      ],
+      "2":[
+        {
+          "rarity":2, "rank":0, "percent":0
+        },
+        {
+          "rarity":2, "rank":1, "percent":0.4
+        },
+        {
+          "rarity":2, "rank":2, "percent":0.6
+        },
+        {
+          "rarity":2, "rank":3, "percent":0.8
+        },
+        {
+          "rarity":2, "rank":4, "percent":1
+        }
+      ],
+      "3":[
+        {
+          "rarity":3, "rank":0, "percent":0
+        },
+        {
+          "rarity":3, "rank":1, "percent":1
+        },
+        {
+          "rarity":3, "rank":2, "percent":2
+        },
+        {
+          "rarity":3, "rank":3, "percent":3
+        },
+        {
+          "rarity":3, "rank":4, "percent":4
+        }
+      ],
+      "4":[
+        {
+          "rarity":4, "rank":0, "percent":0
+        },
+        {
+          "rarity":4, "rank":1, "percent":3
+        },
+        {
+          "rarity":4, "rank":2, "percent":4
+        },
+        {
+          "rarity":4, "rank":3, "percent":5
+        },
+        {
+          "rarity":4, "rank":4, "percent":6
+        }
+      ],
+      "5":[
+        {
+          "rarity":5, "rank":0, "percent":0
+        },
+        {
+          "rarity":5, "rank":1, "percent":12
+        },
+        {
+          "rarity":5, "rank":2, "percent":13
+        },
+        {
+          "rarity":5, "rank":3, "percent":14
+        },
+        {
+          "rarity":5, "rank":4, "percent":15
+        }
+      ]
+    },
+    "threshold":{
+      "eventType":"versus", "threshold1":50, "threshold2":70
+    }
+  }
+}
